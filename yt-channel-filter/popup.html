@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Channel Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Allowed Channels</h2>
+
+    <div class="input-group">
+        <input type="text" id="channelInput" placeholder="Enter channel name">
+        <button id="addChannelBtn">Add</button>
+    </div>
+
+    <div class="backup-controls">
+    <button id="exportBtn">Export</button>
+    <input type="file" id="importFile" accept=".json" style="display:none;">
+    <button id="importBtn">Import</button>
+    </div>
+
+
+    <ul id="channelList"></ul>
+
+    <script src="popup.js"></script>
+</body>
+</html>
